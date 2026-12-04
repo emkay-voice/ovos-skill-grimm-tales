@@ -125,3 +125,7 @@ and [ovos-skill-andersen-tales](https://github.com/emkay-voice/ovos-skill-anders
 
 ## Tags
 #stories #fairytales #grimm #provider #wikisource
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
